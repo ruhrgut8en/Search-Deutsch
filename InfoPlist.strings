@@ -1,0 +1,9 @@
+"CFBundleDisplayName" = "Search Deutsch";
+"CFBundleName" = "Search Deutsch";
+"NSLocalNetworkUsageDescription" = "Webseiten können auf freigegebene Geräte und Dienste in deinem lokalen Netzwerk zugreifen.";
+"NSCameraUsageDescription" = "Websites können nach deiner Kamera fragen. Du entscheidest für jede Website einzeln.";
+"NSMicrophoneUsageDescription" = "Websites können nach deinem Mikrofon fragen. Du entscheidest für jede Website einzeln.";
+"NSLocationUsageDescription" = "Dein Standort wird nur mit deiner Zustimmung an die Website weitergegeben.";
+"NSLocationWhenInUseUsageDescription" = "Dein Standort wird nur mit deiner Zustimmung an die Website weitergegeben.";
+"NSDownloadsFolderUsageDescription" = "Heruntergeladene Dateien werden im Ordner „Downloads“ gespeichert.";
+"NSContactsUsageDescription" = "Zum Ausfüllen eines Formulars kann Search Angaben aus deiner eigenen Kontaktkarte verwenden.";

@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+*.app/
+source/assemble.sh
+*.xcuserdata/
+*.log
+*.zip
+.env*
