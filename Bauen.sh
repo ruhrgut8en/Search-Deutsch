@@ -13,5 +13,10 @@ swiftc -parse-as-library -target arm64-apple-macosx14.0 -swift-version 5 -whole-
 sed -e '/^swift build .*--product Search$/d' -e 's|^BINARY=.*|BINARY="$PWD/build/SearchDE"|' build.sh > assemble.sh
 /bin/bash assemble.sh release
 
-ditto --noextattr --norsrc --noacl 'build/SearchDeutsch-signed' '../Search Deutsch.app'
-codesign --verify --deep --strict '../Search Deutsch.app'
+# Cloud-Ordner können nachträglich Finder-Attribute an .app-Pakete hängen.
+ROOT="$HOME/Library/Developer/Search-Deutsch/Builds"
+mkdir -p "$ROOT"
+DEST="$(mktemp -d "$ROOT/build.XXXXXXXX")/Search Deutsch.app"
+ditto --noextattr --norsrc --noacl 'build/SearchDeutsch-signed' "$DEST"
+codesign --verify --deep --strict "$DEST"
+printf 'Geprüfte App in %s\n' "$DEST"

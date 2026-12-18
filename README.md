@@ -14,10 +14,10 @@ Du brauchst einen Mac mit Apple Silicon, macOS ab 14 und eine aktuelle Xcode-Ins
 git clone https://github.com/ruhrgut8en/Search-Deutsch.git
 cd Search-Deutsch
 bash Bauen.sh
-open "Search Deutsch.app"
+open "$HOME/Library/Developer/Search-Deutsch/Builds"
 ```
 
-Das Skript erstellt die App im Projektordner und prüft die lokale Ad-hoc-Signatur. Es verwendet zwei Compiler-Threads und verzichtet auf Swift-Optimierungen, um den Speicherbedarf beim Bauen zu begrenzen. Der erste Build kann mehrere Minuten dauern.
+Öffne im Finder den zuletzt erstellten Build-Ordner und starte **Search Deutsch.app**. Das Skript erstellt für jeden Build einen eigenen Ordner unter `~/Library/Developer/Search-Deutsch/Builds` außerhalb von iCloud Drive und prüft die lokale Ad-hoc-Signatur. Es verwendet zwei Compiler-Threads und verzichtet auf Swift-Optimierungen, um den Speicherbedarf beim Bauen zu begrenzen. Der erste Build kann mehrere Minuten dauern.
 
 ## Unterschiede zum Original
 
